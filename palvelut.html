@@ -311,6 +311,7 @@
   .svc-cat-intro{ color:var(--text-2); font-size:15.5px; max-width:70ch; margin-bottom:30px; }
 
   .svc-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  @media(min-width:900px){ .svc-grid{ grid-template-columns:repeat(3,1fr); } }
   #ukk .svc-grid{ grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
   .svc-card{ background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px; }
   .svc-card .card-icon{ width:36px; height:36px; margin-bottom:14px; color:var(--accent-light); }
@@ -484,10 +485,18 @@ footer{background:#040810}.footer-inner{opacity:.9}
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Pitääkö turvallisuuskoordinaattori nimetä myös korjaushankkeeseen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä. Rakennustyön turvallisuusasetus koskee uudisrakentamisen lisäksi korjausrakentamista ja kunnossapitoa, ja koordinaattori on nimettävä jokaiseen rakennushankkeeseen. Autamme arvioimaan, mitä teidän hankkeenne vaatii."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Millä alueella Korpnex toimii?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Toimimme Seinäjoelta käsin koko Etelä-Pohjanmaalla. Keikkoja tehdään tarvittaessa myös muualle, esimerkiksi Pirkanmaalle."
+        "text": "Toimimme Seinäjoelta käsin koko Etelä-Pohjanmaalla ja tarvittaessa myös muualla Suomessa."
       }
     },
     {
@@ -708,7 +717,7 @@ footer{background:#040810}.footer-inner{opacity:.9}
     <div class="wrap">
       <div class="section-head reveal"><span class="tag">Usein kysyttyä</span><h2>Helppo aloittaa. Helppo ymmärtää.</h2></div>
       <div class="svc-grid reveal">
-        <div class="svc-card"><h3>Millä alueella Korpnex toimii?</h3><p>Toimimme Seinäjoelta käsin koko Etelä-Pohjanmaalla. Keikkoja tehdään tarvittaessa myös muualle, esimerkiksi Pirkanmaalle.</p></div>
+        <div class="svc-card"><h3>Millä alueella Korpnex toimii?</h3><p>Toimimme Seinäjoelta käsin koko Etelä-Pohjanmaalla ja tarvittaessa myös muualla Suomessa.</p></div>
         <div class="svc-card"><h3>Pitääkö turvallisuuskoordinaattori nimetä myös korjaushankkeeseen?</h3><p>Kyllä. Rakennustyön turvallisuusasetus koskee uudisrakentamisen lisäksi korjausrakentamista ja kunnossapitoa, ja koordinaattori on nimettävä jokaiseen rakennushankkeeseen. Autamme arvioimaan, mitä teidän hankkeenne vaatii.</p></div>
         <div class="svc-card"><h3>Mitä turvallisuuskierros sisältää?</h3><p>Käymme työmaan läpi, kirjaamme havainnot kuvineen asiakasportaaliin ja sovimme korjaavat toimenpiteet ja määräajat työnjohdon kanssa. Korjaukset tarkistetaan seuraavalla käynnillä.</p></div>
         <div class="svc-card"><h3>Mitä TR- ja MVR-mittaus tarkoittavat?</h3><p>TR-mittaus on talonrakennustyömaiden työturvallisuuden havainnointimenetelmä ja MVR-mittaus vastaava menetelmä maa- ja vesirakennustyömaille. Tuloksena on prosenttiluku, joka kertoo, kuinka suuri osa havainnoista oli kunnossa.</p></div>
