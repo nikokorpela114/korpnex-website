@@ -525,6 +525,11 @@ footer{background:#040810}.footer-inner{opacity:.9}
 .hero-tt-badge i{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e}
 .hero-tt-img{display:block;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
 .hero-tt-img img{display:block;width:100%;height:auto}
+.hero-tt--qc{background:linear-gradient(135deg,rgba(32,184,255,.14),rgba(8,17,31,.92) 60%);border-color:rgba(32,184,255,.45)}
+.hero-tt--qc:hover{border-color:rgba(32,184,255,.85)}
+.hero-tt--qc .hero-tt-badge{background:rgba(32,184,255,.14);border-color:rgba(32,184,255,.5);color:#79C7FF}
+.hero-tt--qc .hero-tt-badge i{background:#20B8FF;box-shadow:0 0 8px #20B8FF}
+.hero-tt--qc .hero-tt-text em{color:#79C7FF}
 @media(max-width:1100px){.hero-side{max-width:560px}}
 @media(max-width:480px){.hero-tt{grid-template-columns:1fr 110px}}
 .hero-mark{opacity:.28!important}
@@ -596,9 +601,7 @@ footer{background:#040810}.footer-inner{opacity:.9}
         <p class="lead">Korpnex auttaa rakennusalan yrityksiä tunnistamaan riskit, ratkaisemaan turvallisuuden haasteita ja pitämään sovitut asiat liikkeessä — sekä rakentaa digitaalisia työkaluja työmaan arkeen. Kaikki käytännönläheisesti ja yhteistyössä työmaan kanssa.</p>
         <div class="hero-actions">
           <a href="#yhteystiedot" class="btn-primary">Pyydä tarjous</a>
-          <a href="#palvelut" class="btn-outline">Tutustu palveluihin</a>
           <a href="palvelut.html" class="btn-outline">Kaikki palvelut →</a>
-          <a href="sovellukset.html" class="btn-outline">Sovelluskehitys yrityksille →</a>
         </div>
         <div class="hero-quicklinks">
           <a href="tel:+358453541188">045 354 1188</a><span class="sep">·</span>
@@ -606,9 +609,8 @@ footer{background:#040810}.footer-inner{opacity:.9}
         </div>
         <div class="hero-proof" aria-label="Korpnexin toimintaperiaatteet">
           <span class="proof-pill"><i></i>Käytännön ratkaisut</span>
-          <span class="proof-pill"><i></i>Ennakoiva ote</span>
           <span class="proof-pill"><i></i>Yhteistyössä työmaan kanssa</span>
-          <span class="proof-pill"><i></i>Sovelluskehitys yrityksille</span>
+          <span class="proof-pill"><i></i>Turvallisuuskoordinaattori rakennuttajille</span>
         </div>
       </div>
       <div class="hero-side">
@@ -621,20 +623,15 @@ footer{background:#040810}.footer-inner{opacity:.9}
           </span>
           <span class="hero-tt-img"><img src="img/tt-portaali.webp" alt="Korpnexin asiakasportaali: työmaan avoimet turvallisuushavainnot, TR-indeksi ja havainnon kuittaus puhelimella" width="1800" height="1060"></span>
         </a>
-        <aside class="hero-qc reveal" aria-label="Korpnex QC">
-        <div class="hero-qc-top"><span class="hero-qc-badge"><i></i>Uutuus · nyt myynnissä</span></div>
-        <h2 class="hero-qc-title">Korpnex QC</h2>
-        <p class="hero-qc-sub">Laadunvalvonta työmaalle ilman paperia. Havainnot kuvineen pohjapiirustukseen, korjaukset suoraan asentajan puhelimeen.</p>
-        <a href="korpnex-qc.html" class="hero-qc-shots" aria-label="Katso Korpnex QC">
-          <span class="hero-qc-frame"><img src="img/qc-valvomo.webp" alt="Korpnex QC Valvomo" width="1800" height="906"></span>
-          <span class="hero-qc-phone"><img src="img/qc-asentaja.webp" alt="Korpnex QC asentajan näkymä" width="780" height="1688"></span>
+        <a href="korpnex-qc.html" class="hero-tt hero-tt--qc reveal" aria-label="Korpnex QC">
+          <span class="hero-tt-badge"><i></i>Uutuus · Kokeile 30 pv ilmaiseksi</span>
+          <span class="hero-tt-text">
+            <strong>Korpnex QC</strong>
+            <span>Laadunvalvonta työmaalle ilman paperia. Havainnot kuvineen pohjapiirustukseen.</span>
+            <em>Tutustu ja kokeile →</em>
+          </span>
+          <span class="hero-tt-img"><img src="img/qc-valvomo.webp" alt="Korpnex QC Valvomo: työmaan laatuhavainnot" width="1800" height="906"></span>
         </a>
-        <div class="hero-qc-price"><strong>89 €</strong><span>/kk + alv · rajoittamaton määrä käyttäjiä</span></div>
-        <div class="hero-qc-actions">
-          <a href="https://korpnex-qc.netlify.app/valvomo/" target="_blank" rel="noopener" class="btn-primary">Kokeile 30 pv ilmaiseksi</a>
-          <a href="korpnex-qc.html" class="hero-qc-more">Tutustu →</a>
-        </div>
-      </aside>
       </div>
      </div>
     </div>
