@@ -332,7 +332,7 @@
 :root{--accent2:#75c7ff;--white:#fff;--muted:#8fa2b8;--glow:rgba(18,168,245,.20)}
 body{background:radial-gradient(circle at 85% 0%,rgba(8,120,232,.055),transparent 32%),var(--bg)}
 .wrap{max-width:1240px}
-header{z-index:200}
+header{z-index:200}.mobile-nav{z-index:300}
 .brand span{letter-spacing:.08em}
 .cta,.btn-primary{position:relative;overflow:hidden}
 .cta:after,.btn-primary:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.18),transparent 70%);transform:translateX(-120%);transition:transform .55s}
@@ -688,7 +688,7 @@ footer{background:#040810}.footer-inner{opacity:.9}
           <li>Turvallisuuden seuranta koko hankkeen ajan</li>
         </ul>
         <p>Koordinaattori toimii rakennuttajan edustajana, ja rakennuttajan oma vastuu säilyy. Huolehdimme siitä, että tehtävät tulevat hoidetuiksi.</p>
-        <a href="index.html#yhteystiedot" class="btn-primary" style="display:inline-flex;">Pyydä tarjous →</a>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;"><a href="index.html#yhteystiedot" class="btn-primary" style="display:inline-flex;">Pyydä tarjous →</a><a href="turvallisuuskoordinaattori.html" class="btn-outline" style="display:inline-flex;">Lue lisää koordinaattorista</a></div>
       </div>
     </div>
   </section>
@@ -753,6 +753,7 @@ footer{background:#040810}.footer-inner{opacity:.9}
     <div class="footer-links">
       <a href="kirjaudu.html">Kirjaudu</a>
       <a href="palvelut.html">Palvelut</a>
+      <a href="turvallisuuskoordinaattori.html">Turvallisuuskoordinaattori</a>
       <a href="korpnex-qc.html">Korpnex QC</a>
       <a href="sovellukset.html">Sovellukset</a>
       <a href="index.html#miksi">Meistä</a>
