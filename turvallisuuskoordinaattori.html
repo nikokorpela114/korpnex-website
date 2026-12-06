@@ -509,7 +509,9 @@ footer{background:#040810}.footer-inner{opacity:.9}
   .tk-src-link:hover{ color:var(--text); }
   .tk-benefits{ grid-template-columns:repeat(2,1fr); }
   @media(max-width:760px){ .tk-benefits{ grid-template-columns:1fr; } }
-  .tk-person{ display:flex; gap:22px; align-items:flex-start; background:linear-gradient(160deg,var(--navy-deep),var(--card)); border:1px solid var(--border); border-radius:14px; padding:26px; margin-bottom:18px; }
+  .tk-person{ display:flex; gap:22px; align-items:center; background:linear-gradient(160deg,var(--navy-deep),var(--card)); border:1px solid var(--border); border-radius:14px; padding:26px; margin-bottom:18px; }
+  .tk-person-img{ flex:0 0 150px; width:150px; height:188px; object-fit:cover; border-radius:12px; border:1px solid var(--border); }
+  @media(max-width:560px){ .tk-person-img{ width:100%; max-width:280px; height:auto; aspect-ratio:4/5; } }
   .tk-person-mark{ flex:0 0 64px; height:64px; border-radius:50%; background:var(--accent); display:grid; place-items:center; font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; font-size:20px; color:#fff; }
   .tk-person b{ display:block; font-family:'Plus Jakarta Sans',sans-serif; font-size:19px; }
   .tk-person span{ display:block; color:var(--accent-light); font-size:13.5px; margin:2px 0 10px; }
@@ -788,7 +790,7 @@ footer{background:#040810}.footer-inner{opacity:.9}
     <div class="wrap">
       <div class="svc-cat-head reveal"><h2>Miksi Korpnex?</h2></div>
       <div class="tk-person reveal">
-        <div class="tk-person-mark" aria-hidden="true">NK</div>
+        <img class="tk-person-img" src="img/niko-korpela.webp" alt="Niko Korpela, Korpnex Oy" width="960" height="1200" loading="lazy">
         <div>
           <b>Niko Korpela</b>
           <span>Turvallisuuskoordinaattori, Korpnex Oy · Seinäjoki</span>
